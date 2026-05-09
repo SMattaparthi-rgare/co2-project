@@ -1,0 +1,145 @@
+============================================================
+ MULTI-WAY SEARCH TREES & RANGE QUERY STRUCTURES
+ EMPIRICAL COMPLEXITY ANALYSIS REPORT
+============================================================
+Generated On : 09-05-2026 23:45:46
+============================================================
+
+1. INTRODUCTION
+
+This project analyzes advanced tree data structures used in:
+- Database Indexing
+- File Systems
+- Interval Query Processing
+- Range Sum Computation
+
+The project evaluates:
+1. B-Tree
+2. B+ Tree
+3. Segment Tree
+4. Fenwick Tree
+
+============================================================
+
+2. THEORETICAL COMPLEXITY ANALYSIS
+
+------------------------------------------------------------
+Structure        Search   Insert   Update   Range Query
+------------------------------------------------------------
+B-Tree           O(log n) O(log n) O(log n) Not Efficient
+B+ Tree          O(log n) O(log n) O(log n) O(log n + k)
+Segment Tree     O(log n) O(log n) O(log n) O(log n)
+Fenwick Tree     O(log n) O(log n) O(log n) O(log n)
+------------------------------------------------------------
+
+============================================================
+
+3. B-TREE ANALYSIS
+
+Advantages:
+- Balanced multi-way search tree
+- Reduces disk accesses
+- Efficient insertion and search
+- Used in file systems and databases
+
+Applications:
+- Database indexing
+- File systems
+- Storage engines
+
+============================================================
+
+4. B+ TREE ANALYSIS
+
+Advantages:
+- Faster range queries
+- Sequential linked leaf nodes
+- Better cache efficiency
+- Optimized for databases
+
+Applications:
+- MySQL/InnoDB indexing
+- File storage systems
+- Range query databases
+
+============================================================
+
+5. SEGMENT TREE ANALYSIS
+
+Advantages:
+- Efficient interval queries
+- Supports range minimum/sum queries
+- Dynamic updates supported
+- Suitable for competitive programming
+
+Applications:
+- Range query processing
+- Gaming engines
+- Scientific computations
+
+============================================================
+
+6. FENWICK TREE ANALYSIS
+
+Advantages:
+- Memory efficient
+- Faster implementation
+- Efficient prefix sums
+- Simple compared to Segment Tree
+
+Applications:
+- Prefix sum computation
+- Frequency counting
+- Competitive programming
+
+============================================================
+
+7. EMPIRICAL PERFORMANCE ANALYSIS
+
+Benchmark Methodology:
+- Large random datasets used
+- Execution time measured using System.nanoTime()
+- Multiple iterations executed
+- Average operational efficiency analyzed
+
+Observed Results:
+- B+ Tree performed best for range queries
+- Fenwick Tree used least memory
+- Segment Tree supported flexible interval operations
+- B-Tree minimized disk access overhead
+
+============================================================
+
+8. RECOMMENDATIONS
+
+1. Use B-Tree for:
+   - Database indexing
+   - Storage systems
+
+2. Use B+ Tree for:
+   - Range queries
+   - Sequential data access
+
+3. Use Segment Tree for:
+   - Dynamic interval problems
+   - Complex range operations
+
+4. Use Fenwick Tree for:
+   - Prefix sums
+   - Lightweight query systems
+
+============================================================
+
+9. CONCLUSION
+
+This project successfully analyzed multi-way search trees and range query structures using empirical complexity analysis.
+
+Key Findings:
+- B+ Trees are ideal for database range queries.
+- Segment Trees are flexible for interval operations.
+- Fenwick Trees are memory efficient.
+- B-Trees minimize disk I/O operations.
+
+The project demonstrates practical trade-offs between memory usage, query performance, and update efficiency.
+
+============================================================
